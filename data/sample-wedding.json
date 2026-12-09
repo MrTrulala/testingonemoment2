@@ -1,0 +1,43 @@
+{
+  "themeId": "emerald-serene",
+  "groomName": "Arjuna Pratama, S.T.",
+  "groomParents": "Putra Bpk. H. Darmawan & Ibu Hj. Ratna",
+  "brideName": "Kirana Maheswari, S.Ars.",
+  "brideParents": "Putri Bpk. Ir. Wijaya & Ibu Lestari",
+  "nickGroom": "Arjuna",
+  "nickBride": "Kirana",
+  "opening": "Dengan memohon rahmat Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di hari bahagia kami.",
+  "quote": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan pasangan hidup untukmu agar kamu cenderung dan merasa tenteram kepadanya.",
+
+  "photoCover": "/media/demo/cover.svg",
+  "photoGroom": "/media/demo/groom.svg",
+  "photoBride": "/media/demo/bride.svg",
+  "gallery": [
+    "/media/demo/g1.svg", "/media/demo/g2.svg", "/media/demo/g3.svg",
+    "/media/demo/g4.svg", "/media/demo/g5.svg", "/media/demo/g6.svg"
+  ],
+
+  "events": [
+    { "name": "Akad Nikah", "date": "2027-02-14", "time": "09:00 - 11:00 WIB", "location": "Masjid Agung Al-Azhar", "address": "Jl. Sisingamangaraja, Jakarta Selatan", "mapsUrl": "https://maps.google.com/?q=Masjid+Agung+Al+Azhar+Jakarta" },
+    { "name": "Resepsi Pernikahan", "date": "2027-02-14", "time": "12:00 - 15:00 WIB", "location": "The Royal Emerald Ballroom", "address": "Jakarta", "mapsUrl": "https://maps.google.com/?q=Jakarta+Convention+Center" }
+  ],
+
+  "streaming": { "youtube": "https://youtube.com/@arjunakirana", "instagram": "", "tiktok": "" },
+
+  "bankAccounts": [
+    { "bank": "BCA", "number": "8820194821", "holder": "Arjuna Pratama" }
+  ],
+
+  "loveStory": [
+    { "year": "2022", "text": "Pertemuan pertama di pameran arsitektur Jakarta." },
+    { "year": "2024", "text": "Memutuskan melangkah ke jenjang yang lebih serius." },
+    { "year": "2027", "text": "Mengikat janji suci untuk satu cerita selamanya." }
+  ],
+
+  "dresscode": { "title": "Emerald Green, Champagne Gold & Ivory", "colors": ["#0E3B36", "#C8A253", "#FAF7F2"] },
+
+  "font": "Cormorant Garamond",
+  "musicId": "canon-luxury",
+  "waPreview": { "title": "Undangan Pernikahan Arjuna & Kirana", "description": "Kami mengundang Anda di hari bahagia kami, 14 Februari 2027." },
+  "waTemplate": "Assalamu'alaikum Yth. {nama},\n\nKami mengundang Anda ke acara pernikahan kami. Detail lengkap:\n{link}\n\nTerima kasih, {nama}."
+}

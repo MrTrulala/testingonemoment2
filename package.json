@@ -1,0 +1,14 @@
+{
+  "name": "onestorymoment",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OneStoryMoment: platform undangan digital (core data + web statis untuk Cloudflare Pages).",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/run.js",
+    "check-media": "node scripts/check-media.js",
+    "build": "node scripts/build.js",
+    "dev": "node scripts/build.js && node scripts/serve.js"
+  }
+}

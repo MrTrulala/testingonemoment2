@@ -1,0 +1,8 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/u/:slug", "destination": "/invitation.html" },
+    { "source": "/studio", "destination": "/studio.html" }
+  ]
+}

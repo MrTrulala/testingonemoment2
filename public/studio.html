@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio | OneStoryMoment</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0E3B36">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body class="studio">
+
+  <section class="gate" id="gate">
+    <form class="gate-card" id="loginForm" novalidate>
+      <a class="logo" href="/" style="color:var(--em)">OneStory<i>Moment</i></a>
+      <h1>Masuk Studio</h1>
+      <p>Masukkan token akses yang Anda terima setelah memesan paket.</p>
+      <input id="tokenInput" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="TOKEN-ANDA" aria-label="Token akses">
+      <p class="err" id="loginErr" role="alert"></p>
+      <button class="btn btn-em" type="submit">Masuk</button>
+      <div class="demo-tokens">
+        <b>Mode demo.</b> Token berikut hanya untuk uji coba, klik untuk mengisi:<br>
+        <span id="demoTokens"></span>
+      </div>
+    </form>
+  </section>
+
+  <div id="app" hidden>
+    <header class="topbar">
+      <div class="wrap">
+        <a class="logo" href="/">OneStory<i>Moment</i></a>
+        <div class="top-meta">
+          <span class="pkg-pill" id="pkgPill"></span>
+          <span id="expiryInfo"></span>
+          <button class="btn btn-line btn-sm" id="logoutBtn" type="button">Keluar</button>
+        </div>
+      </div>
+    </header>
+
+    <nav class="tabs" role="tablist" aria-label="Menu studio">
+      <button class="tab" role="tab" data-tab="editor" aria-selected="true">Isi Data</button>
+      <button class="tab" role="tab" data-tab="guests" aria-selected="false">Tamu &amp; WA</button>
+      <button class="tab" role="tab" data-tab="preview" aria-selected="false">Pratinjau</button>
+    </nav>
+
+    <main class="wrap studio-grid">
+      <div class="pane">
+        <div class="pane-editor show" id="paneEditor">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;flex-wrap:wrap">
+            <p class="note">Perubahan tersimpan otomatis di browser ini.</p>
+            <button class="btn btn-line btn-sm" id="sampleBtn" type="button">Isi dengan data contoh</button>
+          </div>
+          <form id="editorForm" novalidate></form>
+        </div>
+        <div class="pane-guests" id="paneGuests"></div>
+      </div>
+      <aside class="preview-col" id="previewCol">
+        <div class="phone-studio"><iframe id="previewFrame" title="Pratinjau undangan" src="/invitation.html?mode=preview"></iframe></div>
+        <p class="note" style="text-align:center;margin-top:10px">Pratinjau langsung, tanpa cover.</p>
+      </aside>
+    </main>
+
+    <div class="statusbar">
+      <div class="wrap">
+        <div class="status-text" id="statusText"></div>
+        <button class="btn btn-gold" id="publishBtn" type="button" disabled>Tayangkan</button>
+      </div>
+    </div>
+  </div>
+
+  <dialog id="pubDlg">
+    <h2>Undangan Tayang</h2>
+    <p class="muted" id="pubInfo"></p>
+    <div class="linkbox"><input id="pubLink" readonly aria-label="Link undangan"><button class="btn btn-em btn-sm" id="pubCopy" type="button">Salin</button></div>
+    <p class="note">Mode lokal: link ini hanya terbuka di browser ini sampai server (Fase 2) dipasang.</p>
+    <div style="display:flex;gap:10px;margin-top:16px;flex-wrap:wrap">
+      <a class="btn btn-gold btn-sm" id="pubOpen" target="_blank" rel="noopener">Buka Undangan</a>
+      <button class="btn btn-line btn-sm" id="pubClose" type="button">Tutup</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="/js/studio.js"></script>
+</body>
+</html>
