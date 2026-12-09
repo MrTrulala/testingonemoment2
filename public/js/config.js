@@ -1,7 +1,7 @@
 // Pengaturan situs. Ganti nomor WA CS di sini.
 export const SITE = {
   name: 'OneStoryMoment',
-  csWa: '6281234567890', // PLACEHOLDER: ganti dengan nomor WA CS asli (format 62...)
+  csWa: '6281388919639', // PLACEHOLDER: ganti dengan nomor WA CS asli (format 62...)
   demoSlug: 'arjuna-kirana',
 };
 
